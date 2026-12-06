@@ -1,0 +1,303 @@
+date,entreprise,statut,secteur,type_contrat,nb_candidatures,date_reponse
+2026-03-17,Kivelzo Studio,sans_reponse,Tech et numérique,Alternance,2,
+2026-04-06,Callu Finance,entretien,Santé,CDD,,2026-04-20
+2026-03-03,Fiud Atelier,refus,Santé,Alternance,3,2026-03-22
+2026-09-25,Kimima Atelier,sans_reponse,Tech et numérique,Stage,,
+2026-09-21,Pakira Finance,sans_reponse,Industrie,CDI,,
+2026-10-26,Ormino Studio,refus,Banque et assurance,CDI,,2026-11-13
+2026-07-30,Orbor Logistique,sans_reponse,,Stage,,
+2026-04-02,Zokifi Atelier,sans_reponse,Santé,CDI,,
+2026-10-06,Velma Systèmes,sans_reponse,Énergie,CDD,2,
+2026-08-28,Temor Conseil,sans_reponse,Commerce,Stage,,
+2026-02-07,Udden Studio,refus,,Freelance,,2026-02-19
+2026-02-06,Udmi Groupe,sans_reponse,Tech et numérique,CDD,,
+2026-03-06,Temnoki Labs,proposition,Tech et numérique,Freelance,,2026-03-24
+2026-11-17,Velorki Labs,sans_reponse,Énergie,Freelance,,
+2026-04-20,Pamami Santé,sans_reponse,Conseil,CDI,,
+2026-02-07,Kifi Labs,entretien,,CDD,2,2026-02-26
+2026-05-28,Ludenlu Systèmes,sans_reponse,Santé,CDD,,
+2026-10-05,Fidenlu Logistique,sans_reponse,Tech et numérique,CDD,2,
+2026-10-14,Sadenden Énergie,refus,Énergie,Freelance,,2026-10-23
+2026-09-17,Tempa Atelier,attente,Énergie,CDI,,
+2026-10-01,Noma Logistique,sans_reponse,Tech et numérique,Freelance,2,
+2026-03-24,Udluor Atelier,sans_reponse,Tech et numérique,CDI,2,
+2026-01-31,Velcal Studio,attente,Banque et assurance,Freelance,,
+2026-06-14,Fimabor Énergie,entretien,Banque et assurance,Alternance,,2026-06-28
+2026-05-07,Fira Labs,sans_reponse,Tech et numérique,CDI,,
+2026-06-24,Ramipa Atelier,entretien,,Stage,,2026-06-30
+2026-05-05,Magalden Énergie,refus,Tech et numérique,CDD,,2026-05-25
+2026-06-12,Denbor Conseil,refus,,Stage,,2026-06-27
+2026-03-31,Sapator Finance,refus,Santé,Freelance,,2026-04-03
+2026-07-26,Saralu Studio,refus,,Stage,,2026-08-10
+2026-04-26,Luki Finance,refus,Industrie,CDD,2,2026-05-05
+2026-04-16,Galvenki Logistique,entretien,Santé,Freelance,,2026-04-27
+2026-05-19,Boror Groupe,refus,Industrie,CDI,2,2026-05-26
+2026-05-07,Galzovel Finance,refus,Banque et assurance,Stage,,2026-05-15
+2026-03-11,Venud Énergie,entretien,Énergie,CDI,,2026-03-16
+2026-09-22,Torvelzo Énergie,refus,Banque et assurance,CDI,,2026-09-30
+2026-03-30,Kitemki Énergie,sans_reponse,Commerce,CDI,,
+2026-07-13,Kino Énergie,sans_reponse,Commerce,Stage,2,
+2026-08-23,Borkima Finance,sans_reponse,,CDI,,
+2026-10-03,Mivelbor Logistique,refus,Industrie,Alternance,2,2026-10-17
+2026-10-18,Paorvel Labs,sans_reponse,Industrie,CDI,,
+2026-08-19,Pamino Atelier,entretien,Énergie,Stage,,2026-08-20
+2026-04-23,Ravel Labs,sans_reponse,Conseil,Alternance,,
+2026-04-08,Nolu Studio,sans_reponse,Santé,Stage,3,
+2026-05-28,Denzora Studio,sans_reponse,Conseil,CDD,,
+2026-08-09,Denzo Labs,sans_reponse,Énergie,Stage,2,
+2026-11-14,Salusa Conseil,attente,Tech et numérique,CDI,,
+2026-03-06,Borzo Logistique,refus,Banque et assurance,CDD,2,2026-03-14
+2026-09-08,Tordentor Studio,refus,Conseil,Alternance,,2026-09-12
+2026-05-26,Venborsa Systèmes,refus,,Alternance,,2026-06-05
+2026-03-13,Caltem Finance,entretien,Tech et numérique,Stage,,2026-03-21
+2026-01-05,Galmior Conseil,refus,Énergie,CDD,,2026-01-06
+2026-06-18,Kinoma Énergie,sans_reponse,Énergie,Freelance,2,
+2026-09-19,Denud Atelier,sans_reponse,Commerce,CDI,2,
+2026-02-06,Raor Logistique,refus,Banque et assurance,Stage,2,2026-02-07
+2026-09-18,Temud Atelier,sans_reponse,Conseil,Freelance,,
+2026-02-22,Fidenzo Studio,proposition,Banque et assurance,Alternance,,2026-02-24
+2026-02-11,Firami Énergie,sans_reponse,Énergie,CDI,,
+2026-03-26,Mino Atelier,signee,Commerce,Stage,,2026-04-01
+2026-09-30,Zotem Studio,entretien,Commerce,Alternance,,2026-10-15
+2026-10-11,Galudud Logistique,refus,Conseil,Stage,,2026-10-26
+2026-09-16,Calvelzo Labs,entretien,Banque et assurance,CDI,,2026-10-02
+2026-05-28,Borpa Atelier,attente,Tech et numérique,Stage,,
+2026-04-22,Orden Labs,sans_reponse,Tech et numérique,CDI,3,
+2026-08-08,Caltor Énergie,entretien,,Freelance,,2026-08-25
+2026-10-08,Fisano Labs,sans_reponse,Commerce,CDD,2,
+2026-09-26,Velcal Conseil,sans_reponse,Conseil,Alternance,,
+2026-06-26,Zopabor Groupe,attente,Santé,Alternance,,
+2026-06-13,Ranotor Finance,entretien,Conseil,Stage,,2026-06-15
+2026-09-30,Udtem Conseil,refus,Énergie,Freelance,,2026-10-10
+2026-04-24,Orlu Studio,sans_reponse,Industrie,Freelance,2,
+2026-05-03,Para Groupe,sans_reponse,Conseil,Freelance,,
+2026-08-18,Fitor Groupe,sans_reponse,Santé,Alternance,,
+2026-01-27,Nofira Énergie,sans_reponse,Commerce,CDD,3,
+2026-04-15,Temma Santé,refus,Tech et numérique,Freelance,,2026-05-05
+2026-11-16,Orvelbor Santé,refus,Santé,Alternance,2,2026-11-22
+2026-08-21,Venorbor Logistique,sans_reponse,Santé,CDI,3,
+2026-08-15,Temudlu Finance,sans_reponse,Industrie,Freelance,,
+2026-05-07,Fior Logistique,sans_reponse,Conseil,Freelance,,
+2026-10-05,Galmara Énergie,attente,Conseil,Stage,,
+2026-06-22,Mabor Logistique,sans_reponse,Industrie,Freelance,,
+2026-10-03,Lumizo Santé,entretien,Santé,Alternance,,2026-10-16
+2026-08-05,Kior Groupe,attente,Industrie,Freelance,,
+2026-07-09,Velgal Logistique,refus,Santé,CDI,,2026-07-24
+2026-10-02,Mator Conseil,entretien,Conseil,CDI,,2026-10-19
+2026-07-15,Zovel Labs,sans_reponse,Commerce,Stage,,
+2026-11-05,Denvel Groupe,refus,Commerce,CDI,2,2026-11-08
+2026-02-08,Vennoki Finance,sans_reponse,Énergie,CDD,3,
+2026-06-19,Vencal Labs,entretien,,CDI,,2026-06-23
+2026-06-13,Denma Atelier,sans_reponse,,Alternance,,
+2026-08-24,Calmama Systèmes,attente,,Stage,2,
+2026-06-20,Makitor Groupe,sans_reponse,,Alternance,,
+2026-08-19,Ordenfi Systèmes,attente,Santé,CDI,,
+2026-06-19,Torma Systèmes,sans_reponse,,Freelance,,
+2026-11-12,Temsa Logistique,sans_reponse,Énergie,CDD,3,
+2026-05-17,Galzogal Systèmes,sans_reponse,Énergie,CDI,3,
+2026-01-31,Torbortor Studio,sans_reponse,Conseil,Freelance,,
+2026-10-19,Fiudden Conseil,sans_reponse,Industrie,Freelance,2,
+2026-02-14,Torfi Énergie,sans_reponse,Conseil,CDI,,
+2026-10-04,Ortem Finance,sans_reponse,Énergie,Freelance,,
+2026-05-21,Udsa Santé,sans_reponse,Énergie,Alternance,3,
+2026-03-04,Nora Studio,refus,Tech et numérique,CDD,3,2026-03-09
+2026-10-19,Fikigal Conseil,sans_reponse,Tech et numérique,Stage,,
+2026-01-22,Venbor Énergie,attente,Santé,Alternance,,
+2026-03-04,Ventorsa Logistique,refus,Tech et numérique,CDI,,2026-03-14
+2026-05-30,Lusa Logistique,sans_reponse,Santé,Freelance,2,
+2026-11-15,Zoki Studio,attente,Énergie,Stage,3,
+2026-02-05,Gallu Énergie,refus,Tech et numérique,CDI,3,2026-02-20
+2026-01-22,Sanobor Énergie,sans_reponse,,Alternance,,
+2026-07-09,Raluor Santé,sans_reponse,Énergie,Stage,,
+2026-02-04,Galor Systèmes,sans_reponse,Énergie,CDI,2,
+2026-05-25,Torvensa Studio,attente,Énergie,Alternance,,
+2026-03-09,Temborgal Conseil,sans_reponse,,CDI,,
+2026-09-16,Fiden Conseil,refus,Industrie,CDI,,2026-09-25
+2026-02-26,Udbor Finance,refus,Énergie,Alternance,3,2026-03-08
+2026-05-10,Kigal Labs,sans_reponse,Énergie,CDI,2,
+2026-08-11,Denden Santé,refus,Tech et numérique,Stage,,2026-08-13
+2026-03-14,Para Studio,sans_reponse,,Stage,,
+2026-11-01,Mipaden Groupe,sans_reponse,Conseil,CDI,,
+2026-03-27,Temkiven Santé,entretien,Banque et assurance,CDI,2,2026-04-08
+2026-04-12,Pacal Finance,sans_reponse,Banque et assurance,Alternance,,
+2026-08-21,Venven Santé,refus,Industrie,Alternance,3,2026-08-30
+2026-04-05,Lura Labs,refus,Énergie,CDD,,2026-04-14
+2026-08-07,Mimi Groupe,refus,Commerce,CDI,,2026-08-11
+2026-08-05,Luluzo Studio,attente,Industrie,Alternance,3,
+2026-04-14,Ormical Groupe,attente,Énergie,CDI,,
+2026-03-21,Kiud Logistique,refus,Santé,CDI,2,2026-04-01
+2026-09-06,Paluven Groupe,sans_reponse,Banque et assurance,Stage,,
+2026-03-31,Denvel Atelier,refus,Industrie,Alternance,,2026-04-20
+2026-07-16,Satorpa Atelier,sans_reponse,,CDD,,
+2026-06-01,Caludven Finance,sans_reponse,Énergie,CDI,,
+2026-02-02,Velmavel Santé,entretien,Tech et numérique,CDD,,2026-02-18
+2026-08-28,Nolu Finance,refus,Conseil,CDD,2,2026-09-17
+2026-08-04,Magalno Conseil,proposition,Tech et numérique,CDI,,2026-08-06
+2026-11-05,Fiki Logistique,sans_reponse,Santé,CDI,,
+2026-02-10,Fiven Conseil,refus,Énergie,Freelance,2,2026-02-16
+2026-08-28,Kimifi Santé,sans_reponse,Santé,CDI,,
+2026-09-16,Denmitor Énergie,sans_reponse,Commerce,Freelance,,
+2026-07-15,Tempa Groupe,refus,Énergie,Stage,3,2026-07-18
+2026-02-18,Mitorfi Studio,sans_reponse,,Stage,,
+2026-04-24,Torvel Logistique,sans_reponse,Tech et numérique,Stage,3,
+2026-06-03,Caldencal Groupe,refus,Commerce,Alternance,,2026-06-15
+2026-10-18,Lupami Atelier,refus,Santé,CDD,,2026-10-28
+2026-04-18,Kimisa Énergie,refus,Banque et assurance,Stage,,2026-05-06
+2026-11-11,Parazo Groupe,refus,Tech et numérique,Alternance,,2026-11-22
+2026-05-12,Temki Studio,sans_reponse,,Stage,,
+2026-06-03,Maven Atelier,refus,Énergie,CDI,,2026-06-13
+2026-06-06,Patempa Groupe,refus,Énergie,CDI,3,2026-06-16
+2026-01-22,Maki Groupe,sans_reponse,Commerce,CDD,3,
+2026-04-24,Sapama Atelier,attente,,Freelance,,
+2026-03-09,Temfiki Conseil,sans_reponse,Santé,CDI,,
+2026-10-28,Fivelden Groupe,refus,Commerce,Freelance,3,2026-10-30
+2026-08-27,Mipaki Atelier,sans_reponse,Tech et numérique,Freelance,,
+2026-08-25,Miud Conseil,sans_reponse,Commerce,Stage,3,
+2026-06-13,Sami Atelier,sans_reponse,Commerce,Freelance,3,
+2026-03-15,Miud Logistique,refus,Industrie,CDI,,2026-03-20
+2026-02-17,Mara Finance,refus,Industrie,CDI,,2026-03-06
+2026-03-27,Calcallu Studio,refus,Conseil,Freelance,,2026-04-15
+2026-10-30,Torpaki Conseil,sans_reponse,Conseil,Alternance,,
+2026-11-01,Lusaud Labs,refus,Conseil,Stage,2,2026-11-04
+2026-05-15,Paborgal Labs,sans_reponse,Industrie,CDD,3,
+2026-10-25,Venor Atelier,sans_reponse,Banque et assurance,Stage,3,
+2026-02-19,Denfi Finance,sans_reponse,Conseil,Stage,3,
+2026-11-08,Saud Conseil,sans_reponse,,CDD,,
+2026-09-13,Kiud Énergie,sans_reponse,,CDD,2,
+2026-04-14,Ramagal Énergie,attente,,CDI,,
+2026-05-13,Kitem Studio,attente,Commerce,Freelance,2,
+2026-08-06,Luvenki Santé,refus,Conseil,Alternance,2,2026-08-14
+2026-01-19,Maorgal Finance,refus,Commerce,CDI,,2026-02-07
+2026-03-27,Firaor Conseil,refus,Tech et numérique,Stage,,2026-03-28
+2026-05-12,Velgalgal Systèmes,attente,Banque et assurance,Freelance,,
+2026-10-31,Tormara Finance,sans_reponse,Santé,Freelance,,
+2026-06-30,Lutemra Énergie,sans_reponse,Banque et assurance,Stage,,
+2026-06-24,Galdenden Conseil,sans_reponse,,CDI,,
+2026-03-20,Savenra Atelier,entretien,,CDD,3,2026-04-06
+2026-09-23,Borvensa Conseil,sans_reponse,Commerce,CDI,2,
+2026-03-25,Galcallu Groupe,entretien,Tech et numérique,Stage,,2026-03-30
+2026-02-12,Mibor Conseil,sans_reponse,Énergie,Stage,,
+2026-09-10,Tormano Énergie,refus,,Freelance,,2026-09-29
+2026-03-23,Velpa Énergie,sans_reponse,Banque et assurance,Stage,,
+2026-02-05,Orvelud Logistique,sans_reponse,Santé,CDI,3,
+2026-01-30,Nolutor Atelier,sans_reponse,Conseil,Stage,3,
+2026-01-23,Raud Logistique,refus,Santé,Alternance,2,2026-02-01
+2026-04-08,Luvelcal Labs,refus,Industrie,Alternance,3,2026-04-28
+2026-09-08,Ravencal Atelier,sans_reponse,Commerce,Alternance,3,
+2026-10-16,Saud Studio,sans_reponse,,Freelance,,
+2026-10-04,Denvel Conseil,sans_reponse,Industrie,Stage,,
+2026-06-08,Manora Finance,refus,Conseil,Alternance,,2026-06-09
+2026-06-29,Venborki Finance,sans_reponse,Commerce,Alternance,2,
+2026-05-11,Madenden Énergie,sans_reponse,Tech et numérique,Freelance,2,
+2026-05-13,Zotor Groupe,attente,Tech et numérique,CDD,,
+2026-03-31,Saorfi Finance,sans_reponse,Conseil,Stage,3,
+2026-01-26,Mavel Logistique,attente,Santé,CDI,,
+2026-11-18,Safi Énergie,sans_reponse,Conseil,Freelance,3,
+2026-06-02,Calracal Studio,sans_reponse,,Stage,,
+2026-06-24,Calud Labs,sans_reponse,,Alternance,,
+2026-08-23,Kior Conseil,sans_reponse,Santé,Stage,,
+2026-07-23,Zocal Systèmes,refus,Conseil,Freelance,,2026-08-10
+2026-06-27,Borgal Atelier,attente,Santé,Freelance,,
+2026-02-15,Tembor Atelier,sans_reponse,Santé,Stage,,
+2026-03-23,Kimami Finance,sans_reponse,,CDD,,
+2026-03-13,Orpatem Finance,refus,Énergie,Freelance,,2026-03-23
+2026-05-20,Mizocal Labs,sans_reponse,Santé,CDI,2,
+2026-08-17,Mapa Groupe,sans_reponse,Banque et assurance,Stage,,
+2026-05-18,Temmaki Finance,refus,Santé,CDD,,2026-06-05
+2026-04-25,Bortorma Atelier,sans_reponse,Commerce,Freelance,,
+2026-06-14,Calkical Santé,sans_reponse,Industrie,Stage,,
+2026-04-22,Torkibor Studio,refus,,Stage,,2026-04-29
+2026-04-16,Mator Santé,attente,Santé,Freelance,,
+2026-06-26,Venmama Énergie,entretien,Industrie,CDI,,2026-07-11
+2026-10-07,Calor Santé,sans_reponse,,Alternance,,
+2026-07-27,Paborud Logistique,refus,Énergie,Stage,,2026-08-12
+2026-07-14,Borden Conseil,sans_reponse,Conseil,Stage,2,
+2026-08-24,Galpa Systèmes,refus,Énergie,CDI,,2026-08-25
+2026-07-01,Pakilu Groupe,refus,Industrie,Stage,2,2026-07-11
+2026-07-02,Udvenden Atelier,refus,Santé,Freelance,2,2026-07-20
+2026-05-15,Vendensa Santé,refus,Industrie,CDI,,2026-06-02
+2026-10-22,Fizo Finance,sans_reponse,Santé,CDD,,
+2026-10-31,Ratemno Studio,sans_reponse,Commerce,Alternance,,
+2026-09-15,Pavelra Atelier,refus,Industrie,Alternance,,2026-09-26
+2026-11-08,Kira Labs,attente,,CDD,,
+2026-07-07,Fimalu Labs,sans_reponse,Santé,Alternance,2,
+2026-11-09,Venfizo Finance,attente,Banque et assurance,CDD,,
+2026-02-09,Pasami Labs,sans_reponse,Industrie,Stage,,
+2026-07-19,Borud Studio,entretien,Banque et assurance,CDI,,2026-08-01
+2026-05-27,Orcal Systèmes,sans_reponse,Conseil,Freelance,,
+2026-09-08,Temborma Finance,attente,Banque et assurance,CDI,2,
+2026-04-21,Temno Atelier,sans_reponse,Santé,Alternance,,
+2026-08-31,Velven Groupe,entretien,Conseil,CDD,,2026-09-18
+2026-07-29,Borcal Conseil,refus,Commerce,Stage,,2026-08-14
+2026-02-22,Orden Groupe,attente,Santé,Stage,,
+2026-01-20,Temgal Groupe,sans_reponse,,CDD,,
+2026-05-09,Zopa Studio,sans_reponse,,Alternance,,
+2026-08-15,Kitemmi Conseil,sans_reponse,Conseil,Stage,,
+2026-10-17,Luki Santé,attente,Commerce,Freelance,,
+2026-05-29,Velno Santé,entretien,Commerce,Stage,,2026-06-08
+2026-11-16,Lucal Labs,refus,,Stage,,2026-11-30
+2026-08-04,Savenbor Studio,sans_reponse,Commerce,Freelance,,
+2026-11-06,Galmaud Finance,entretien,Industrie,CDD,,2026-11-09
+2026-05-18,Mibor Logistique,refus,Commerce,Freelance,,2026-06-04
+2026-03-07,Borven Atelier,sans_reponse,,CDD,,
+2026-01-17,Temud Studio,sans_reponse,,Alternance,,
+2026-01-31,Galzono Labs,sans_reponse,Santé,Stage,3,
+2026-06-09,Kivel Groupe,sans_reponse,Commerce,CDI,3,
+2026-01-05,Uddenlu Studio,proposition,Tech et numérique,CDD,,2026-01-15
+2026-10-13,Velcalzo Conseil,sans_reponse,Industrie,CDI,2,
+2026-06-16,Denluma Conseil,refus,,Stage,2,2026-07-03
+2026-04-10,Venma Studio,entretien,Énergie,Freelance,,2026-04-15
+2026-03-12,Miluden Groupe,sans_reponse,Banque et assurance,Alternance,3,
+2026-02-02,Raor Studio,sans_reponse,Santé,Alternance,,
+2026-07-04,Migalzo Studio,entretien,Tech et numérique,CDD,,2026-07-11
+2026-09-26,Nosabor Conseil,sans_reponse,Banque et assurance,Freelance,,
+2026-10-12,Galzomi Logistique,sans_reponse,Énergie,Stage,3,
+2026-09-14,Nomipa Groupe,sans_reponse,Banque et assurance,CDD,3,
+2026-08-19,Borfi Systèmes,sans_reponse,Tech et numérique,CDD,,
+2026-11-03,Para Atelier,refus,Tech et numérique,CDI,2,2026-11-22
+2026-09-07,Mitemsa Logistique,entretien,Industrie,Stage,,2026-09-24
+2026-04-18,Lupano Atelier,sans_reponse,Industrie,Stage,,
+2026-10-10,Temno Systèmes,refus,,Freelance,3,2026-10-22
+2026-11-18,Orfi Énergie,sans_reponse,Énergie,Freelance,,
+2026-08-06,Patem Énergie,sans_reponse,Tech et numérique,Stage,,
+2026-01-28,Venvel Santé,sans_reponse,Banque et assurance,Stage,3,
+2026-11-18,Fivel Atelier,sans_reponse,Santé,CDI,3,
+2026-09-17,Galpa Groupe,sans_reponse,Conseil,CDI,2,
+2026-08-27,Kitorcal Atelier,sans_reponse,,CDD,2,
+2026-03-03,Zoki Énergie,attente,Industrie,Freelance,3,
+2026-11-14,Denra Logistique,sans_reponse,Tech et numérique,Stage,3,
+2026-11-11,Zosa Santé,refus,Industrie,Stage,,2026-11-24
+2026-04-24,Zomi Conseil,sans_reponse,Conseil,Alternance,,
+2026-11-19,Dengalcal Systèmes,sans_reponse,Tech et numérique,Alternance,,
+2026-04-22,Torgalbor Énergie,refus,Banque et assurance,CDI,,2026-05-03
+2026-09-30,Madenud Santé,refus,Industrie,CDI,,2026-10-09
+2026-07-13,Kiudmi Studio,refus,,CDD,2,2026-07-28
+2026-02-23,Sacal Systèmes,sans_reponse,Industrie,CDI,,
+2026-09-03,Galfi Groupe,sans_reponse,,CDI,2,
+2026-04-05,Malu Santé,sans_reponse,Énergie,CDD,,
+2026-07-06,Fipa Santé,entretien,Énergie,CDD,,2026-07-13
+2026-11-10,Fitem Santé,refus,Commerce,CDD,,2026-11-24
+2026-08-10,Galborvel Logistique,refus,Industrie,Freelance,2,2026-08-15
+2026-07-02,Finoki Finance,sans_reponse,Tech et numérique,Freelance,3,
+2026-04-10,Borormi Conseil,refus,Banque et assurance,CDD,,2026-04-25
+2026-10-25,Lupalu Groupe,sans_reponse,Conseil,CDI,,
+2026-07-21,Calven Systèmes,refus,Commerce,CDI,2,2026-08-09
+2026-01-26,Tordenven Labs,sans_reponse,Conseil,Alternance,,
+2026-05-08,Sator Groupe,refus,Tech et numérique,Stage,,2026-05-16
+2026-07-26,Temmi Conseil,sans_reponse,Tech et numérique,Alternance,,
+2026-07-21,Noorki Énergie,refus,Tech et numérique,Freelance,2,2026-08-03
+2026-06-06,Velud Atelier,sans_reponse,Tech et numérique,Freelance,,
+2026-06-08,Mipa Énergie,sans_reponse,Énergie,Alternance,2,
+2026-01-11,Galraud Labs,sans_reponse,Industrie,CDD,,
+2026-03-23,Calmipa Atelier,sans_reponse,Banque et assurance,CDI,,
+2026-01-15,Firafi Systèmes,refus,Énergie,Freelance,,2026-01-29
+2026-06-20,Venorbor Groupe,refus,Énergie,CDI,,2026-07-04
+2026-03-11,Galpa Atelier,sans_reponse,Énergie,Alternance,3,
+2026-02-19,Paorma Studio,sans_reponse,Commerce,CDI,,
+2026-10-27,Torvelpa Labs,entretien,Santé,CDD,3,2026-11-07
+2026-03-26,Zovel Finance,sans_reponse,Santé,CDD,2,
+2026-02-03,Temgalor Conseil,attente,Industrie,CDD,,
+2026-01-09,Manovel Labs,sans_reponse,Industrie,CDD,,
+2026-06-24,Calcalsa Labs,refus,Industrie,CDI,,2026-06-26
+2026-03-17,Kivelzo Studio,sans_reponse,Tech et numérique,Alternance,2,
+2026-04-06,Callu Finance,entretien,Santé,CDD,,2026-04-20

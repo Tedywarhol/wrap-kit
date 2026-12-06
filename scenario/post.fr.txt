@@ -1,0 +1,10 @@
+Spotify a son Wrap. GitHub aussi. Moi, j'ai fait le mien : celui de ma recherche d'emploi.
+
+{total} candidatures en {annee}.
+{signature}
+
+Alors oui, j'ai compté. Et j'en ai fait une vidéo de {duree} secondes.{voix_ia}
+
+Et vous, vous en êtes à combien ?
+
+#recherchedemploi #wrapped

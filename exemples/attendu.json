@@ -1,0 +1,48 @@
+{
+ "petit.csv": {
+  "lignes": 40,
+  "total_pondere": 57,
+  "statuts": {
+   "sans_reponse": 26,
+   "refus": 12,
+   "attente": 11,
+   "entretien": 7,
+   "proposition": 0,
+   "signee": 1
+  },
+  "entreprises": 40,
+  "premiere_date": "2026-01-20",
+  "derniere_date": "2026-11-15"
+ },
+ "moyen.csv": {
+  "lignes": 302,
+  "total_pondere": 447,
+  "statuts": {
+   "sans_reponse": 242,
+   "refus": 126,
+   "attente": 38,
+   "entretien": 36,
+   "proposition": 4,
+   "signee": 1
+  },
+  "entreprises": 300,
+  "premiere_date": "2026-01-05",
+  "derniere_date": "2026-11-19",
+  "doublons": 2
+ },
+ "sans-signature.csv": {
+  "lignes": 120,
+  "total_pondere": 183,
+  "statuts": {
+   "sans_reponse": 100,
+   "refus": 46,
+   "attente": 19,
+   "entretien": 7,
+   "proposition": 11,
+   "signee": 0
+  },
+  "entreprises": 120,
+  "premiere_date": "2026-01-08",
+  "derniere_date": "2026-11-15"
+ }
+}

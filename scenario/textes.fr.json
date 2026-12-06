@@ -1,0 +1,12 @@
+{
+  "_aide": "Textes de la vidéo. Variables : {total}, {annee}, {mois_pic}, {n_secteurs}, {n_entreprises}. Ton par défaut : sobre, tout public.",
+  "accroche": "Oui, j'ai compté.",
+  "silence": "Le silence aussi est une réponse.",
+  "refus": "fois « nous avons le regret »",
+  "signature": "Il suffisait d'une.",
+  "fin": "Fais le tien avec le kit !",
+  "mois_titre_pic": "Mes candidatures ont explosé en {annee}",
+  "mois_titre_plat": "Mes candidatures mois par mois en {annee}",
+  "mois_sous_titre": "le mois le plus chargé de {annee}",
+  "secteurs_titre": "{n_secteurs} {categorie_titre}, {total_secteurs} candidatures"
+}

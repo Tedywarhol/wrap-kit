@@ -1,0 +1,9 @@
+{
+  "_aide": "Profils testés dans l'ordre ; le premier dont toutes les conditions sont vraies gagne. Conditions : min_total, max_total, min_opportunites (entretien + proposition + signée), min_part_sans_reponse_attente (entre 0 et 1).",
+  "profils": [
+    {"nom": ["LE", "PERSÉVÉRANT"], "regle": "{seuil} candidatures ou plus : le Persévérant", "seuil": 300, "si": {"min_total": 300}},
+    {"nom": ["LE", "SNIPER"], "regle": "peu de candidatures, des réponses : le Sniper", "si": {"max_total": 99, "min_opportunites": 3}},
+    {"nom": ["LE", "PATIENT"], "regle": "beaucoup de silence, beaucoup de patience : le Patient", "si": {"min_part_sans_reponse_attente": 0.85}},
+    {"nom": ["L'", "ÉCLAIREUR"], "regle": "chaque candidature m'a appris quelque chose : l'Éclaireur", "si": {}}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "_aide": "Correspondance entre les mots de l'utilisateur et les statuts du Wrap. Comparaison sans accents ni majuscules. Ajouter ses propres mots dans les listes.",
+  "colonnes": {
+    "company": "entreprise",
+    "societe": "entreprise",
+    "status": "statut",
+    "etat": "statut",
+    "sector": "secteur",
+    "contract": "type_contrat",
+    "type": "type_contrat",
+    "nb": "nb_candidatures",
+    "count": "nb_candidatures",
+    "reply_date": "date_reponse",
+    "response_date": "date_reponse",
+    "proof": "preuve",
+    "confidence": "confiance"
+  },
+  "statuts": {
+    "sans_reponse": ["sans reponse", "pas de reponse", "aucune reponse", "silence", "no reply", "no response", "ghoste", "ghosted"],
+    "attente": ["attente", "en attente", "envoyee", "envoye", "postule", "candidature envoyee", "accuse de reception", "pending", "sent", "applied"],
+    "refus": ["refus", "refuse", "refusee", "rejet", "rejete", "rejetee", "negatif", "declined", "rejected"],
+    "entretien": ["entretien", "opportunite", "opportunite reelle", "echange", "call", "interview", "screening"],
+    "proposition": ["proposition", "offre", "offre recue", "offer", "proposition recue"],
+    "signee": ["signee", "signe", "accepte", "acceptee", "embauche", "hired", "accepted", "signed"]
+  }
+}

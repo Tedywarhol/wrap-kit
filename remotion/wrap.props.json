@@ -1,0 +1,170 @@
+{
+ "total": 57,
+ "annee": 2026,
+ "statuts": {
+  "sansReponse": 26,
+  "refus": 12,
+  "attente": 11,
+  "opportunites": 7,
+  "signee": 1
+ },
+ "mois": [
+  {
+   "court": "janv.",
+   "long": "Janvier",
+   "lettre": "J",
+   "n": 2
+  },
+  {
+   "court": "févr.",
+   "long": "Février",
+   "lettre": "F",
+   "n": 3
+  },
+  {
+   "court": "mars",
+   "long": "Mars",
+   "lettre": "M",
+   "n": 8
+  },
+  {
+   "court": "avril",
+   "long": "Avril",
+   "lettre": "A",
+   "n": 6
+  },
+  {
+   "court": "mai",
+   "long": "Mai",
+   "lettre": "M",
+   "n": 5
+  },
+  {
+   "court": "juin",
+   "long": "Juin",
+   "lettre": "J",
+   "n": 2
+  },
+  {
+   "court": "juil.",
+   "long": "Juillet",
+   "lettre": "J",
+   "n": 8
+  },
+  {
+   "court": "août",
+   "long": "Août",
+   "lettre": "A",
+   "n": 13
+  },
+  {
+   "court": "sept.",
+   "long": "Septembre",
+   "lettre": "S",
+   "n": 4
+  },
+  {
+   "court": "oct.",
+   "long": "Octobre",
+   "lettre": "O",
+   "n": 3
+  },
+  {
+   "court": "nov.",
+   "long": "Novembre",
+   "lettre": "N",
+   "n": 3
+  }
+ ],
+ "secteurs": [
+  {
+   "nom": "Tech et numérique",
+   "n": 13
+  },
+  {
+   "nom": "Banque et assurance",
+   "n": 9
+  },
+  {
+   "nom": "Énergie",
+   "n": 9
+  },
+  {
+   "nom": "Industrie",
+   "n": 8
+  },
+  {
+   "nom": "Commerce",
+   "n": 5
+  }
+ ],
+ "categorie": "secteurs",
+ "noteSecteurs": "Mes candidatures par secteur, 2026 (n = 57). 7 non classées.",
+ "jours": [
+  {
+   "nom": "LUN",
+   "long": "LUNDI",
+   "n": 9
+  },
+  {
+   "nom": "MAR",
+   "long": "MARDI",
+   "n": 13
+  },
+  {
+   "nom": "MER",
+   "long": "MERCREDI",
+   "n": 9
+  },
+  {
+   "nom": "JEU",
+   "long": "JEUDI",
+   "n": 5
+  },
+  {
+   "nom": "VEN",
+   "long": "VENDREDI",
+   "n": 6
+  },
+  {
+   "nom": "SAM",
+   "long": "SAMEDI",
+   "n": 5
+  },
+  {
+   "nom": "DIM",
+   "long": "DIMANCHE",
+   "n": 10
+  }
+ ],
+ "entreprisesN": 40,
+ "avecEntreprise": 57,
+ "sansEntreprise": 0,
+ "uneSeule": 28,
+ "signature": {
+  "mode": "signee",
+  "gros": "1",
+  "titre": "1 signature.",
+  "sous": "Il suffisait d'une.",
+  "tampon": "SIGNÉ",
+  "voix": "Et tout ça, pour une seule signature."
+ },
+ "profil": {
+  "nom": [
+   "LE",
+   "SNIPER"
+  ],
+  "regle": "peu de candidatures, des réponses : le Sniper"
+ },
+ "sources": [],
+ "textes": {
+  "accroche": "Oui, j'ai compté.",
+  "silence": "Le silence aussi est une réponse.",
+  "refus": "fois « nous avons le regret »",
+  "signature": "Il suffisait d'une.",
+  "fin": "Fais le tien avec le kit !",
+  "mois_sous_titre": "le mois le plus chargé de 2026",
+  "secteurs_titre": "Cinq secteurs, 44 candidatures",
+  "mois_titre": "Mes candidatures ont explosé en 2026"
+ }
+}

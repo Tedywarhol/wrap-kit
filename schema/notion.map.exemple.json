@@ -1,0 +1,8 @@
+{
+  "_aide": "Colonne du CSV : nom exact de la propriété dans ta base Notion. date, entreprise et statut sont obligatoires ; les autres sont facultatives.",
+  "date": "Date d'envoi",
+  "entreprise": "Entreprise",
+  "statut": "Statut",
+  "secteur": "Secteur",
+  "type_contrat": "Type de contrat"
+}

@@ -1,0 +1,14 @@
+{
+  "_aide": "Un texte par scène, lu à voix haute. Variables : {total}, {annee}, {pic}, {pic_n}, {secteur1}, {secteur1_n}, {entreprises}, {jour}, {jour_n}, {sans_reponse}, {refus}, {attente}, {opportunites}, {profil}, {fin}. Les nombres sont écrits en toutes lettres pour que la voix les lise en français.",
+  "style": "pince-sans-rire, énergique, accent français sur les nombres, rythme vif",
+  "scenes": [
+    "{total} candidatures, en {annee}. Oui, j'ai compté.",
+    "Mois par mois, voilà ce que ça donne. Et le sommet, c'est {pic}, avec {pic_n} candidatures.",
+    "Et {categorie_phrase}, ça donne quoi ? {secteur1} arrive en tête, avec {secteur1_n} candidatures.",
+    "Passons aux entreprises : {entreprises} différentes ont reçu ma candidature. Et voilà le top des entreprises où j'ai postulé.",
+    "Quel jour j'envoie le plus ? {jour} l'emporte, avec {jour_n}. Et voici les sept jours.",
+    "Au final, chaque point est une candidature : {sans_reponse} sans réponse, {refus} refus, {attente} en attente et {opportunites} opportunités.",
+    "{fin}",
+    "Voilà ma carte : {profil}. Scanne le code, fais le tien, et améliore le kit. J'ai hâte de voir le résultat !"
+  ]
+}

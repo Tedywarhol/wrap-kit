@@ -1,0 +1,8 @@
+donnees/
+.env
+sortie/
+node_modules/
+__pycache__/
+*.pyc
+remotion/node_modules/
+remotion/out/
