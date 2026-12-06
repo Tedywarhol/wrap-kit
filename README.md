@@ -7,7 +7,9 @@ Fabrique ton « Wrap » de recherche d'emploi : une vidéo verticale, un rapport
 *Les huit scènes de la vidéo, ici avec le jeu fictif `exemples/moyen.csv`. Les chiffres, les mois, les secteurs, le jour record et la scène finale s'adaptent à tes données.*
 
 ## Comment ça marche
-![Du CSV à la vidéo : validation, calcul, données, scènes Remotion, montage](docs/images/fonctionnement.svg)
+<p><img src="docs/images/carrousel/diapo-01.png" width="19%" alt="Diapositive 1 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-02.png" width="19%" alt="Diapositive 2 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-03.png" width="19%" alt="Diapositive 3 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-04.png" width="19%" alt="Diapositive 4 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-05.png" width="19%" alt="Diapositive 5 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-06.png" width="19%" alt="Diapositive 6 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-07.png" width="19%" alt="Diapositive 7 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-08.png" width="19%" alt="Diapositive 8 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-09.png" width="19%" alt="Diapositive 9 sur 10 : comment fonctionne le kit"><img src="docs/images/carrousel/diapo-10.png" width="19%" alt="Diapositive 10 sur 10 : comment fonctionne le kit"></p>
+
+*Les dix diapositives du carrousel, de la collecte des candidatures à la vidéo finale (chiffres d'exemple fictifs).*
 
 1. Tes candidatures sont dans un CSV (à la main, depuis Notion, ou classées par un agent IA depuis Gmail).
 2. `wrap check` valide le fichier, `wrap stats` calcule les chiffres, `wrap props` écrit `remotion/wrap.props.json`.
