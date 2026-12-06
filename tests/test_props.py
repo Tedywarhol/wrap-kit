@@ -115,10 +115,10 @@ class Profils(unittest.TestCase):
         return {"total": total, "statuts": base}
 
     def test_ordre_et_conditions(self):
-        self.assertEqual(profil(self.stats(570, sans_reponse=300))["nom"][1], "PERSÉVÉRANT")
-        self.assertEqual(profil(self.stats(60, refus=20, entretien=5, sans_reponse=35))["nom"][1], "SNIPER")
-        self.assertEqual(profil(self.stats(150, sans_reponse=120, attente=20, refus=10))["nom"][1], "PATIENT")
-        self.assertEqual(profil(self.stats(150, sans_reponse=50, refus=60, entretien=40))["nom"][1], "ÉCLAIREUR")
+        self.assertEqual(profil(self.stats(570, sans_reponse=300))["nom"][1], "VOLUME")
+        self.assertEqual(profil(self.stats(60, refus=20, entretien=5, sans_reponse=35))["nom"][1], "CIBLÉS")
+        self.assertEqual(profil(self.stats(150, sans_reponse=120, attente=20, refus=10))["nom"][1], "ATTENTE")
+        self.assertEqual(profil(self.stats(150, sans_reponse=50, refus=60, entretien=40))["nom"][1], "PROGRESSION")
 
     def test_la_regle_affiche_le_seuil(self):
         self.assertIn("300 candidatures ou plus", profil(self.stats(400, sans_reponse=100))["regle"])

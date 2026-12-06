@@ -47,7 +47,7 @@ const Chip: React.FC<{ left: number; debut: number; t: number; fond: string; chi
   return <div style={{ position: "absolute", left, top: 1640, display: "flex", alignItems: "center", gap: 14, background: fond, border: `6px solid ${COUL.encre}`, borderRadius: 44, padding: "12px 30px", font: `900 36px/1 ${DISPLAY}`, boxShadow: `8px 8px 0 ${COUL.encre}`, transform: `scale(${s})`, transformOrigin: "50% 50%" }}>{children}</div>;
 };
 
-/** Scène 8 : carte de fin « Le Persévérant » à partager, question ouverte, like et abonnement. Fond jaune (même couleur que la scène 1 : la vidéo peut boucler). */
+/** Scène 8 : carte de fin (profil) à partager, question ouverte, like et abonnement. Fond jaune (même couleur que la scène 1 : la vidéo peut boucler). */
 export const S8V2: React.FC<{ musique: boolean }> = ({ musique }) => {
   const { fps } = useVideoConfig();
   const t = useCurrentFrame() / fps / SLOW;
